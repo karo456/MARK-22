@@ -1,0 +1,3 @@
+# انسخ الملف ده باسم .dev.vars للاختبار المحلي بـ: npx wrangler pages dev
+BACKEND_URL=http://127.0.0.1:3001
+PROXY_SECRET=حط-هنا-نفس-السر-اللي-في-Railway

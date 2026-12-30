@@ -1,0 +1,7 @@
+# إعدادات Cloudflare Pages لموقع MineWorks
+# - الملفات الثابتة في public/ والـ Functions في functions/
+# - BACKEND_URL و PROXY_SECRET بيتظبطوا من Cloudflare Dashboard → Workers & Pages → المشروع → Settings → Variables and Secrets
+#   (للاختبار المحلي: حطهم في ملف .dev.vars جانب الملف ده — شوف .dev.vars.example)
+name = "mineworks"
+compatibility_date = "2026-12-30"
+pages_build_output_dir = "public"
